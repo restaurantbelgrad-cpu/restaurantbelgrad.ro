@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
 Sitemap: https://restaurantbelgrad.ro/sitemap.xml
-# republicare stie
